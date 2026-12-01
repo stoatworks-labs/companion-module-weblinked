@@ -15,12 +15,12 @@ The [project page](https://stoatworks-labs.com/software/companion-weblinked/) ha
 
 ## Download
 
-**[v1.1.3](https://github.com/stoatworks-labs/companion-module-weblinked/releases/tag/v1.1.3)**
+**[v1.1.4](https://github.com/stoatworks-labs/companion-module-weblinked/releases/tag/v1.1.4)**
 
 This release contains:
 
-- [`companion-module-weblinked-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-weblinked/releases/latest/download/companion-module-weblinked-pkg.tgz) — npm package, 13 KB
-- [`weblinked-1.1.3.tgz`](https://github.com/stoatworks-labs/companion-module-weblinked/releases/download/v1.1.3/weblinked-1.1.3.tgz) — npm package, 13 KB
+- [`companion-module-weblinked-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-weblinked/releases/latest/download/companion-module-weblinked-pkg.tgz) — npm package, 14 KB
+- [`weblinked-1.1.4.tgz`](https://github.com/stoatworks-labs/companion-module-weblinked/releases/download/v1.1.4/weblinked-1.1.4.tgz) — npm package, 14 KB
 
 All builds, checksums and release notes: [github.com/stoatworks-labs/companion-module-weblinked/releases](https://github.com/stoatworks-labs/companion-module-weblinked/releases).
 
